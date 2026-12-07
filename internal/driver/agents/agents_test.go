@@ -36,6 +36,11 @@ import (
 	"github.com/retr0h/agentpack/internal/testutil"
 )
 
+func TestMain(m *testing.M) {
+	agents.RegisterAll()
+	os.Exit(m.Run())
+}
+
 func TestDefs(t *testing.T) {
 	t.Parallel()
 
