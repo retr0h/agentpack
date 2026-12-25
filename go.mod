@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/avfs/avfs v0.35.0
 	github.com/charmbracelet/lipgloss v1.1.1
-	github.com/go-git/go-git/v5 v5.19.4
+	github.com/go-git/go-git/v5 v5.19.5
 	github.com/jdx/go-netrc v1.0.0
 	github.com/mattn/go-isatty v0.0.24
 	github.com/muesli/termenv v0.16.0
